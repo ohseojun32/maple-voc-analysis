@@ -22,5 +22,5 @@ SOFTWARE.
 
 ---
 This license applies to the source code (*.py) only.
-Post titles collected from Inven (data/, validation/sample_30.csv) are not
+Post titles collected from Inven (data/raw_posts.csv, data/voc_dataset.csv) are not
 covered: their copyright belongs to the original authors.
